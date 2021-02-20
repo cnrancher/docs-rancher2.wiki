@@ -21,7 +21,7 @@
 
 不论用户使用的是哪个链接访问 Rancher 中文文档官网，能看到的内容都是一样的。
 
-启用新链接之后，没有更新 Algolia DocSearch 中`rancher.json`的链接，所以触发了这个问题。Algolia DocSearch 客服帮忙修改了他们配置文件中的链接后，搜索框的功能就恢复正常，至此事情告一段落。当时也没有去深究背后的原因，觉得能用就行了。
+启用新链接之后，没有更新 Algolia DocSearch 中`rancher.json`的链接，所以触发了这个问题。Algolia DocSearch 客服帮忙把配置文件中的链接重新添加了一遍之后（添加的依然是老链接 https://rancher2.docs.rancher.cn/），搜索框的功能就恢复正常，至此事情告一段落。当时也没有去深究背后的原因，觉得能用就行了。
 
 ### 2020 年 11 月
 
