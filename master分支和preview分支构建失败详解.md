@@ -5,17 +5,17 @@
  
 ## 常见报错及解决方法
 ### Malformed XML
-* 报错信息：ErrorMessage="The XML you provided was not well-formed or did not validate against our published schema."
+* 报错信息：`ErrorMessage="The XML you provided was not well-formed or did not validate against our published schema."`
 * 出现报错的场景：每次大幅更新文档结构和内容时，都会触发 “Malformed XML”报错。
 * 现象：流水线显示报错，而已作出的改动可以更新到现网。
 * 排查：这个报错信息出自阿里云OSS，官方的解释如下："XML格式非法，请求中XML非法，请根据具体请求排除参考接口：DeleteObjects、CompleteMultipartUpload、PutBucketLogging、PutBucketWebsite、PutBucketLifecycle、PutBucketReferer、PutBucketCORS。"官方的解释显然没有给我们定位问题提供任何思路方法。
 * 解决方法：经过 Rancher中国社区支持工程师@ksd的多次尝试， 这个报错的最优解是清空阿里云OSS中的所有文件，然后重新上传一遍。代价是文档网站会有一段时间（~30mins）不可用。我们推测出现这个报错的原因是：由于更新前后后文档网页的数量和内容变化巨大，阿里云OSS无法正确对比变化，误认为有错。
 ### mode is not defined
-* 报错信息：ReferenceError: mode is not defined
-* 出现报错的场景：`<br/>`和“</br>”常见于表格内，用于另起一行描述。在Rancher英文文档中常见。由于中文文档的框架不兼容这个玩意，在翻译过程中，遗留的“<br/>”和“</br>”会触发报错。
-* 解决方法：全局搜索 “<br/>”和“</br>”，删除后 add、commit、push -f，重新跑一遍流水线就好了。
+* 报错信息：`ReferenceError: mode is not defined`
+* 出现报错的场景：`<br/>`和`</br>`常见于表格内，用于另起一行描述。在Rancher英文文档中常见。由于中文文档的框架不兼容这个玩意，在翻译过程中，遗留的“<br/>”和“</br>”会触发报错。
+* 解决方法：全局搜索 `<br/>`和`</br>`，删除后 add、commit、push -f，重新跑一遍流水线就好了。
 ### Page unavailable
-* 报错信息：Sorry, the page you are looking for is currently unavailable. Please try again later
+* 报错信息：`Sorry, the page you are looking for is currently unavailable. Please try again later`
 * 出现报错的场景：常见于网络连接不稳定的场景，并不是因为文档本身有问题，而是因为网络连接不稳定（科学上网）导致文档上传OSS断断续续的时候，会触发这个报错。
 * 解决方法：出现该报错信息后，单击drone右上方的 “restart”按钮重新开始（重启大法好）。如果重启之后还有报错的话，出问题的地方就是科学上网工具，可以考虑换个节点试试看。
  
