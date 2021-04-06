@@ -1,1 +1,1 @@
-Welcome to the docs-rancher2 wiki!
+记录在使用Docusaurus框架开发文档的过程中碰到的一些疑难杂症和心得体会
