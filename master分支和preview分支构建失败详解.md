@@ -22,9 +22,9 @@
 ## 总结
 首先看报错信息，一般来说报错信息虽然不会明确告诉你错误出现在哪个文件的哪一行，但是至少会告诉你错误的类型。如果报错信息没有提供有用的东西，则可以去看看官方文档。再不行的话就去看看Google、StackOverflow、CSDN等网站。
 ## References
-    * https://drone-pandaria.cnrancher.com/cnrancher/docs-rancher2
-    * https://error-center.aliyun.com/status/product/Oss
-    * https://help.aliyun.com/document_detail/185228.htm?spm=a2c4g.11186623.2.8.609b57a7l7acgx#concept-1957777
-    * https://github.com/cnrancher/docs-rancher2/issues/426
+* https://drone-pandaria.cnrancher.com/cnrancher/docs-rancher2
+* https://error-center.aliyun.com/status/product/Oss
+* https://help.aliyun.com/document_detail/185228.htm?spm=a2c4g.11186623.2.8.609b57a7l7acgx#concept-1957777
+* https://github.com/cnrancher/docs-rancher2/issues/426
 
 
