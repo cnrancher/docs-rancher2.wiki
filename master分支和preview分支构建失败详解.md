@@ -20,7 +20,9 @@
 * 解决方法：出现该报错信息后，单击drone右上方的 “restart”按钮重新开始（重启大法好）。如果重启之后还有报错的话，出问题的地方就是科学上网工具，可以考虑换个节点试试看。
  
 ## 总结
-首先看报错信息，一般来说报错信息虽然不会明确告诉你错误出现在哪个文件的哪一行，但是至少会告诉你错误的类型。如果报错信息没有提供有用的东西，则可以去看看官方文档。再不行的话就去看看Google、StackOverflow、CSDN等网站。
+1. 首先看报错信息，一般来说报错信息虽然不会明确告诉你错误出现在哪个文件的哪一行，但是至少会告诉你错误的类型。
+1. 如果报错信息没有提供有用的东西，则可以去看看官方文档。再不行的话就去看看Google、StackOverflow、CSDN等网站。
+1. Last Resorts：重启和删库重来
 ## References
 * https://drone-pandaria.cnrancher.com/cnrancher/docs-rancher2
 * https://error-center.aliyun.com/status/product/Oss
