@@ -49,3 +49,7 @@ text
 </Tabs>
 
 ```
+
+效果：
+
+![](https://tva1.sinaimg.cn/large/008i3skNgy1gwwad0d0utj31700a6ab2.jpg)
